@@ -2,45 +2,82 @@
 
 # Raghuprasaad Iyer
 
-### Software engineer building dependable backends, practical AI workflows, and useful web experiences.
+### AI-native, ownership-driven engineer shipping production-grade, scalable web applications—with reliability at the core.
 
 [![GitHub](https://img.shields.io/badge/GitHub-raghupviyer-181717?style=for-the-badge&logo=github)](https://github.com/raghupviyer)
+[![ChurchLyrics](https://img.shields.io/badge/Live_Project-ChurchLyrics-2ea44f?style=for-the-badge)](https://churchlyrics.netlify.app)
 
 </div>
 
----
+I build across the stack: from fast, accessible web experiences to resilient APIs, data pipelines, cloud infrastructure, and AI-powered workflows. I value end-to-end ownership, pragmatic architecture, and systems that remain dependable under real-world conditions.
 
-I enjoy turning real-world problems into software that is thoughtful to use and solid under the hood. My work spans **Go and backend systems**, **Python and agentic automation**, and **TypeScript/JavaScript web development**—from concurrency-sensitive APIs to small, polished browser tools.
+## What I work with
 
-## Featured work
+- **Frontend:** React, Next.js, Angular, Astro, TypeScript, JavaScript, Tailwind CSS, Core Web Vitals, Figma
+- **Backend:** Node.js, Express.js, Hono, Rust (Actix-web), REST APIs
+- **Data:** PostgreSQL, MySQL, MongoDB, Redis
+- **Cloud & delivery:** AWS (Amplify, S3, RDS, Lambda, SQS, SNS, CloudWatch, Cognito), Cloudflare Workers and R2, Git, GitHub, CI/CD
+- **AI & automation:** Claude Code, Cursor, LLMs, agentic AI, CrewAI, tool calling, AI orchestration, Jira MCP
 
-### 🎟️ [Go Seat Booking System](https://github.com/raghupviyer/go-seatbooking-system)
-A movie-ticket booking API built with **Go, PostgreSQL, and Docker**. Designed to prevent double-selling under contention, with idempotent reservations, seat holds, health checks, and Prometheus metrics. Its README documents a 20,000-request burst test and the consistency checks used to validate the results.
+## Experience
 
-### 🤖 [TeleBoard](https://github.com/raghupviyer/TeleBoard)
-A **Python + CrewAI** workflow that turns Telegram conversations into organized work in Jira or OpenProject. Includes message classification, ticket matching and updates, approval prompts, and proactive follow-up drafting.
+### Full-Stack Developer · Liger Mobility — Mumbai, India
+*Aug 2026 – Present*
 
-### 📷 [React QR Scanner](https://github.com/raghupviyer/react-qr-scanner)
-A React camera-scanning library for QR codes and other barcode formats, with configurable camera constraints and result/error callbacks.
+- Planned and built an electric-scooter company website in Astro, including an AWS Amplify CI/CD pipeline and research tailored to the business and its competitors.
+- Integrated website forms with Odoo CRM, including duplicate detection and reconciliation for returning visitors.
+- Designed a resilient intake pipeline using AWS SQS and Lambda to pace requests to Odoo, with retries, a dead-letter queue, SSM Parameter Store secrets, and CloudWatch/SNS alerts.
+- Designing a fleet management portal for remote commands, OTA firmware rollouts, telemetry, analytics, role-based access, vehicle tracking, and dealership handover.
 
-### 🧩 [E-Commerce projects](https://github.com/raghupviyer?tab=repositories&q=ecom)
-A collection of frontend and backend experiments, including a React storefront and a Java backend project.
+### Software Engineer · Ticker Ltd. (3.0 Verse & eXchange1) — Mumbai, India
+*Jan 2024 – Oct 2026*
 
-## More projects
+- Built across the Angular frontend, Node.js middleware, and Rust/SQLx REST API for the eXchange1 Admin Panel.
+- Developed Angular trading experiences for 3.0 Verse, including a unified orders view combining live WebSocket streams backed by Redis with REST data from MySQL.
+- Created a configuration-driven CRUD component reusable across database entities, and implemented granular role-based access controls.
+- Built a Tokio-based Rust data pipeline with a dedicated CSV export thread to keep request handling non-blocking.
+- Improved Core Web Vitals through lazy loading, rendering changes, and asset-delivery optimisations; helped adapt desktop Angular interfaces for mobile.
+- Initiated a CrewAI/Jira MCP agent workflow that turns Telegram issue threads into Jira tasks and maps messages to comments.
 
-- [Crypto Pulse](https://github.com/raghupviyer/crypto-pulse) — a Next.js web project.
-- [Web3 Wallet](https://github.com/raghupviyer/web3-wallet) · [Web3 Wallet 2](https://github.com/raghupviyer/web3-wallet-2) — wallet interface experiments.
-- [Boot.dev](https://github.com/raghupviyer/boot.dev) — Python work across data structures, algorithms, backend, and AI development.
-- [Weather app](https://github.com/raghupviyer/node-weather-app) · [Todo list](https://github.com/raghupviyer/to-do-list-css-js) · [Tic-tac-toe](https://github.com/raghupviyer/tic-tac-toe-react) — smaller web projects and learning builds.
+### Full-Stack Developer · AthleteArc — Remote
+*Apr 2026 – Jun 2026*
 
-## Tools I work with
+- Contributed to a sports-performance platform in a Turborepo monorepo spanning Next.js and React Native.
+- Developed nutrition features integrating USDA and OpenFoodFacts for food search and barcode lookup, alongside AI meal recognition.
 
-`Go` · `Python` · `JavaScript` · `TypeScript` · `React` · `Next.js` · `PostgreSQL` · `Docker` · `CrewAI`
+### Freelance Full-Stack Developer · Self-employed — Remote
+*May 2022 – Dec 2023*
+
+- Built an international art gallery and e-commerce platform with a Cloudflare Workers backend, Prisma, Neon PostgreSQL, React/Vite admin, and Astro storefront. Features included inventory, cart, order tracking, and dispute management; SEO included Open Graph metadata, JSON-LD, and an autogenerated sitemap.
+- Built [Greater Grace Fellowship](https://ggfmumbai.org/) with Next.js App Router and Builder.io CMS, achieving a 100/100 Lighthouse score and implementing SEO, sitemap, robots, and Search Console setup.
+
+### Earlier experience
+
+- **Frontend Developer Intern · Omikron Technologies** — Built React interfaces for three client products, including SND.XYZ, a decentralised blockchain micro-blogging app. *(Feb 2022 – Apr 2022)*
+- **Full Stack Developer Intern · Youth India E-School** — Led interns delivering an LMS with React/Next.js, Node.js APIs, PostgreSQL, and AWS. *(Jun 2021 – Dec 2021)*
+
+## Selected projects
+
+### [ChurchLyrics](https://churchlyrics.netlify.app) · In production
+A real-time lyrics and Bible-verse presentation app built with React and the Web Presentation API. Synchronises multilingual content across displays, supports P2P multi-device control without a server dependency, and includes chord stripping, live video backgrounds, split-screen language layouts, and a customisable presentation design system.
+
+### [Go Seat Booking System](https://github.com/raghupviyer/go-seatbooking-system)
+A Go and PostgreSQL movie-ticket booking API designed to prevent double-selling under contention. Features idempotent reservations, seat holds, health checks, and Prometheus metrics; its documented load test covers a 20,000-request burst.
+
+### [TeleBoard](https://github.com/raghupviyer/TeleBoard)
+A Python and CrewAI workflow that classifies Telegram conversations and syncs work into Jira or OpenProject, with approval prompts and proactive follow-up drafting.
+
+### [React QR Scanner](https://github.com/raghupviyer/react-qr-scanner)
+A React camera-scanning library for QR codes and additional barcode formats, with configurable camera constraints and result/error callbacks.
+
+### More from my repositories
+
+[Crypto Pulse](https://github.com/raghupviyer/crypto-pulse) · [Web3 Wallet](https://github.com/raghupviyer/web3-wallet) · [E-Commerce projects](https://github.com/raghupviyer?tab=repositories&q=ecom) · [Python learning projects](https://github.com/raghupviyer/boot.dev)
 
 ---
 
 <div align="center">
 
-**Have an interesting problem to solve?** [Explore my repositories](https://github.com/raghupviyer?tab=repositories) or reach out through GitHub.
+**Interested in building something dependable and useful?** [Explore my repositories](https://github.com/raghupviyer?tab=repositories) or connect with me on [GitHub](https://github.com/raghupviyer).
 
 </div>
