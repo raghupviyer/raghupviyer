@@ -1,83 +1,168 @@
 <div align="center">
 
-# Raghuprasaad Iyer
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=700&color=7C3AED&center=true&vCenter=true&width=850&lines=I+turn+hard+problems+into+shipped+software.;Full-stack+craft.+Backend+grit.+AI-native+energy.;Building+systems+that+keep+working+under+pressure." alt="Animated intro: full-stack engineer, backend builder, AI-native developer" />
 
-### AI-native, ownership-driven engineer shipping production-grade, scalable web applications—with reliability at the core.
+# RAGHUPRASAAD IYER
 
-[![GitHub](https://img.shields.io/badge/GitHub-raghupviyer-181717?style=for-the-badge&logo=github)](https://github.com/raghupviyer)
-[![ChurchLyrics](https://img.shields.io/badge/Live_Project-ChurchLyrics-2ea44f?style=for-the-badge)](https://churchlyrics.netlify.app)
+**ENGINEER / BUILDER / SYSTEMS THINKER**
+
+`PRODUCT-MINDED` · `AI-NATIVE` · `RELIABILITY-OBSESSED`
+
+[![GitHub](https://img.shields.io/badge/GitHub-Explore_my_work-111827?style=for-the-badge&logo=github)](https://github.com/raghupviyer)
+[![ChurchLyrics](https://img.shields.io/badge/IN_PRODUCTION-ChurchLyrics-7C3AED?style=for-the-badge&logo=netlify&logoColor=white)](https://churchlyrics.netlify.app)
 
 </div>
 
-I build across the stack: from fast, accessible web experiences to resilient APIs, data pipelines, cloud infrastructure, and AI-powered workflows. I value end-to-end ownership, pragmatic architecture, and systems that remain dependable under real-world conditions.
+---
 
-## What I work with
+## `01 / THE BUILD MODE`
 
-- **Frontend:** React, Next.js, Angular, Astro, TypeScript, JavaScript, Tailwind CSS, Core Web Vitals, Figma
-- **Backend:** Node.js, Express.js, Hono, Rust (Actix-web), REST APIs
-- **Data:** PostgreSQL, MySQL, MongoDB, Redis
-- **Cloud & delivery:** AWS (Amplify, S3, RDS, Lambda, SQS, SNS, CloudWatch, Cognito), Cloudflare Workers and R2, Git, GitHub, CI/CD
-- **AI & automation:** Claude Code, Cursor, LLMs, agentic AI, CrewAI, tool calling, AI orchestration, Jira MCP
+I like the whole journey: **understand the problem → shape the system → ship the thing → make it reliable.**
 
-## Experience
+From cloud queues that protect an upstream CRM, to trading interfaces that unify live data, to AI agents that turn chat into organized work—I build software for the messy, real version of the problem.
 
-### Full-Stack Developer · Liger Mobility — Mumbai, India
-*Aug 2026 – Present*
+<div align="center">
 
-- Planned and built an electric-scooter company website in Astro, including an AWS Amplify CI/CD pipeline and research tailored to the business and its competitors.
-- Integrated website forms with Odoo CRM, including duplicate detection and reconciliation for returning visitors.
-- Designed a resilient intake pipeline using AWS SQS and Lambda to pace requests to Odoo, with retries, a dead-letter queue, SSM Parameter Store secrets, and CloudWatch/SNS alerts.
-- Designing a fleet management portal for remote commands, OTA firmware rollouts, telemetry, analytics, role-based access, vehicle tracking, and dealership handover.
+| ⚡ PRODUCT THINKING | 🧱 FULL-STACK OWNERSHIP | 🛡️ RELIABILITY BY DESIGN | 🧠 AI IN THE LOOP |
+|:---:|:---:|:---:|:---:|
+| From user need to shipped experience | UI → API → data → cloud | Queues, retries, observability, concurrency | Agents, tools, orchestration, useful automation |
 
-### Software Engineer · Ticker Ltd. (3.0 Verse & eXchange1) — Mumbai, India
-*Jan 2024 – Oct 2026*
+</div>
 
-- Built across the Angular frontend, Node.js middleware, and Rust/SQLx REST API for the eXchange1 Admin Panel.
-- Developed Angular trading experiences for 3.0 Verse, including a unified orders view combining live WebSocket streams backed by Redis with REST data from MySQL.
-- Created a configuration-driven CRUD component reusable across database entities, and implemented granular role-based access controls.
-- Built a Tokio-based Rust data pipeline with a dedicated CSV export thread to keep request handling non-blocking.
-- Improved Core Web Vitals through lazy loading, rendering changes, and asset-delivery optimisations; helped adapt desktop Angular interfaces for mobile.
-- Initiated a CrewAI/Jira MCP agent workflow that turns Telegram issue threads into Jira tasks and maps messages to comments.
+## `02 / FEATURED BUILDS`
 
-### Full-Stack Developer · AthleteArc — Remote
-*Apr 2026 – Jun 2026*
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Contributed to a sports-performance platform in a Turborepo monorepo spanning Next.js and React Native.
-- Developed nutrition features integrating USDA and OpenFoodFacts for food search and barcode lookup, alongside AI meal recognition.
+### 🎛️ CHURCHLYRICS
+**LIVE · MULTI-SCREEN · ZERO-SERVER CONTROL**
 
-### Freelance Full-Stack Developer · Self-employed — Remote
-*May 2022 – Dec 2023*
+A live presentation system for lyrics and Bible verses. Synchronise multilingual content across displays, control multiple devices peer-to-peer, and build a custom stage experience.
 
-- Built an international art gallery and e-commerce platform with a Cloudflare Workers backend, Prisma, Neon PostgreSQL, React/Vite admin, and Astro storefront. Features included inventory, cart, order tracking, and dispute management; SEO included Open Graph metadata, JSON-LD, and an autogenerated sitemap.
-- Built [Greater Grace Fellowship](https://ggfmumbai.org/) with Next.js App Router and Builder.io CMS, achieving a 100/100 Lighthouse score and implementing SEO, sitemap, robots, and Search Console setup.
+`React` `Presentation API` `P2P` `Media Devices`
 
-### Earlier experience
+[**OPEN THE LIVE APP ↗**](https://churchlyrics.netlify.app)
 
-- **Frontend Developer Intern · Omikron Technologies** — Built React interfaces for three client products, including SND.XYZ, a decentralised blockchain micro-blogging app. *(Feb 2022 – Apr 2022)*
-- **Full Stack Developer Intern · Youth India E-School** — Led interns delivering an LMS with React/Next.js, Node.js APIs, PostgreSQL, and AWS. *(Jun 2021 – Dec 2021)*
+</td>
+<td width="50%" valign="top">
 
-## Selected projects
+### 🎟️ SEAT BOOKING SYSTEM
+**GO · POSTGRES · CONCURRENCY UNDER FIRE**
 
-### [ChurchLyrics](https://churchlyrics.netlify.app) · In production
-A real-time lyrics and Bible-verse presentation app built with React and the Web Presentation API. Synchronises multilingual content across displays, supports P2P multi-device control without a server dependency, and includes chord stripping, live video backgrounds, split-screen language layouts, and a customisable presentation design system.
+A booking API engineered around the hard question: what happens when thousands of people want the same seat? Idempotency, transactional seat holds, metrics, and a documented **20,000-request burst test**.
 
-### [Go Seat Booking System](https://github.com/raghupviyer/go-seatbooking-system)
-A Go and PostgreSQL movie-ticket booking API designed to prevent double-selling under contention. Features idempotent reservations, seat holds, health checks, and Prometheus metrics; its documented load test covers a 20,000-request burst.
+`Go` `PostgreSQL` `Docker` `Prometheus`
 
-### [TeleBoard](https://github.com/raghupviyer/TeleBoard)
-A Python and CrewAI workflow that classifies Telegram conversations and syncs work into Jira or OpenProject, with approval prompts and proactive follow-up drafting.
+[**EXPLORE THE SYSTEM ↗**](https://github.com/raghupviyer/go-seatbooking-system)
 
-### [React QR Scanner](https://github.com/raghupviyer/react-qr-scanner)
-A React camera-scanning library for QR codes and additional barcode formats, with configurable camera constraints and result/error callbacks.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### More from my repositories
+### 🤖 TELEBOARD
+**MESSY CHAT → ACTIONABLE WORK**
 
-[Crypto Pulse](https://github.com/raghupviyer/crypto-pulse) · [Web3 Wallet](https://github.com/raghupviyer/web3-wallet) · [E-Commerce projects](https://github.com/raghupviyer?tab=repositories&q=ecom) · [Python learning projects](https://github.com/raghupviyer/boot.dev)
+An agentic workflow that reads Telegram conversations, classifies requests, syncs tasks to Jira or OpenProject, and drafts follow-ups.
+
+`Python` `CrewAI` `Jira MCP` `Agentic AI`
+
+[**SEE THE AGENT WORKFLOW ↗**](https://github.com/raghupviyer/TeleBoard)
+
+</td>
+<td width="50%" valign="top">
+
+### 📷 REACT QR SCANNER
+**CAMERA IN · SCANNED DATA OUT**
+
+A reusable React camera-scanning library with configurable camera constraints, result and error callbacks, and support for QR and other barcode formats.
+
+`React` `TypeScript` `Camera APIs`
+
+[**CHECK OUT THE LIBRARY ↗**](https://github.com/raghupviyer/react-qr-scanner)
+
+</td>
+</tr>
+</table>
+
+## `03 / SYSTEM CAPABILITIES`
+
+```text
+┌─ EXPERIENCE LAYER ─────────────────────────────────────────────────┐
+│  React · Next.js · Angular · Astro · TypeScript · Tailwind CSS      │
+│  Responsive UI · Core Web Vitals · real-time interfaces             │
+├─ APPLICATION & DATA ────────────────────────────────────────────────┤
+│  Node.js · Express · Hono · Rust / Actix-web · REST APIs            │
+│  PostgreSQL · MySQL · MongoDB · Redis                                │
+├─ CLOUD & DELIVERY ──────────────────────────────────────────────────┤
+│  AWS · Cloudflare Workers / R2 · CI/CD · queues · observability     │
+├─ AI & AUTOMATION ───────────────────────────────────────────────────┤
+│  LLMs · CrewAI · tool calling · Jira MCP · agent orchestration      │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+<details>
+<summary><b>🔎 Open the systems toolbox</b></summary>
+<br />
+
+- **Cloud:** AWS Amplify, S3, RDS, Lambda, SQS, SNS, CloudWatch, Cognito; Cloudflare Workers and R2
+- **Frontend craft:** performance-minded rendering, Core Web Vitals, responsive product interfaces, Figma
+- **Backend patterns:** REST APIs, async processing, idempotency, retries, dead-letter queues, RBAC
+- **AI-assisted building:** Claude Code, Cursor, LLM integrations, CrewAI, tool calling, Jira MCP
+
+</details>
+
+## `04 / BUILT IN THE REAL WORLD`
+
+<details>
+<summary><b>🛵 Liger Mobility — connected products & cloud workflows</b></summary>
+<br />
+
+Planned and built an Astro company website and AWS Amplify delivery pipeline; connected forms to Odoo CRM with duplicate detection; designed an SQS/Lambda intake flow with retries, dead-letter handling, managed secrets, and operational alerts. Also designing a fleet platform for telemetry, OTA updates, remote commands, analytics, access control, and vehicle lifecycle tracking.
+
+</details>
+
+<details>
+<summary><b>📈 Ticker — trading platforms & high-performance systems</b></summary>
+<br />
+
+Worked across Angular, Node.js, Rust, SQLx, Redis, and MySQL. Built unified live orders experiences, reusable configuration-driven admin tooling, granular RBAC, and a Tokio data pipeline with non-blocking CSV exports. Improved Core Web Vitals and helped bring desktop trading interfaces to mobile. Initiated an AI workflow that turns Telegram issue threads into Jira tasks.
+
+</details>
+
+<details>
+<summary><b>🥗 AthleteArc — sports performance & AI-powered nutrition</b></summary>
+<br />
+
+Contributed in a Next.js / React Native Turborepo and built nutrition integrations for USDA and OpenFoodFacts, including search and barcode lookup, alongside AI meal-recognition work.
+
+</details>
+
+<details>
+<summary><b>🌍 Freelance — ecommerce, galleries & fast websites</b></summary>
+<br />
+
+Built an international art gallery and commerce platform with Astro, React/Vite, Cloudflare Workers, Prisma, and Neon PostgreSQL. Built [Greater Grace Fellowship](https://ggfmumbai.org/) with Next.js and Builder.io, reaching a reported 100/100 Lighthouse score.
+
+</details>
+
+## `05 / THE SIGNAL`
+
+<div align="center">
+
+**REAL-TIME UX** &nbsp; × &nbsp; **RESILIENT BACKENDS** &nbsp; × &nbsp; **CLOUD-NATIVE DELIVERY** &nbsp; × &nbsp; **PRACTICAL AI**
+
+*Less checkbox engineering. More thoughtful systems that make it all the way to production.*
+
+[![Explore repositories](https://img.shields.io/badge/EXPLORE-ALL_REPOSITORIES-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raghupviyer?tab=repositories)
+
+</div>
 
 ---
 
 <div align="center">
 
-**Interested in building something dependable and useful?** [Explore my repositories](https://github.com/raghupviyer?tab=repositories) or connect with me on [GitHub](https://github.com/raghupviyer).
+<sub>Designed in Markdown. Animated intro provided by <a href="https://github.com/DenverCoder1/readme-typing-svg">readme-typing-svg</a>.</sub>
 
 </div>
